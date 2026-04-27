@@ -24,11 +24,11 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
-        pygame.display.flip()
         deltatime = clock.tick(60)
         dt = deltatime / 1000
         updatable.update(dt)
         for sprite in drawable:
             sprite.draw(screen)
+        pygame.display.flip()
 if __name__ == "__main__":
     main()
